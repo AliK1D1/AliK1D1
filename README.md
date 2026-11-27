@@ -17,13 +17,26 @@
 
 ---
 
-### 🚀 Projets en vedette
+### 🚀 Projet en vedette
 
-<p align="center">
-  <a href="https://github.com/AliK1D1/calendrier"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=AliK1D1&repo=calendrier&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/AliK1D1/Calendrier-Mobile"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=AliK1D1&repo=Calendrier-Mobile&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/AliK1D1/Adept-Project"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=AliK1D1&repo=Adept-Project&theme=tokyonight&hide_border=true" /></a>
-</p>
+<table>
+  <tr>
+    <td>
+      <h3>📅 <a href="https://github.com/AliK1D1/calendrier">FreeCrew</a></h3>
+      <p>App de calendrier partagé, sur le web et sur mobile : horaires partagés et disponibilités de tes amis, en un coup d'œil.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+        <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
+        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+      </p>
+      <p>🔗 <a href="https://calendrier-opal.vercel.app/"><b>Voir le site en ligne</b></a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -40,8 +53,7 @@
 ### 📈 Mon activité
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AliK1D1&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&locale=fr" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliK1D1&layout=compact&theme=tokyonight&hide_border=true&locale=fr" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AliK1D1&show_icons=true&count_private=true&hide_rank=true&hide=stars,issues,contribs&theme=tokyonight&hide_border=true&locale=fr" />
 </p>
 
 <p align="center">
