@@ -53,7 +53,7 @@
 ### 📈 Mon activité
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AliK1D1&show_icons=true&count_private=true&include_all_commits=true&show=prs_merged,prs_merged_percentage&hide=stars,issues,contribs&hide_rank=true&custom_title=Mes%20stats%20GitHub&theme=tokyonight&hide_border=true&locale=fr" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AliK1D1&show_icons=true&count_private=true&show=prs_merged,prs_merged_percentage&hide=stars,issues,contribs&hide_rank=true&custom_title=Mes%20stats%20GitHub&theme=tokyonight&hide_border=true&locale=fr" />
 </p>
 
 <p align="center">
